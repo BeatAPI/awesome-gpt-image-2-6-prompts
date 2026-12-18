@@ -4,7 +4,7 @@
 
 Source-attributed GPT Image 2.6 images, looping GIFs, and prompts curated by [BeatAPI](https://beatapi.io/gpt-image-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-6-prompts). **118 examples** (116 complete prompts · 2 creator showcases) — click any card to open its full prompt and reference media.
 
-**[Live Prompt Gallery](https://beatapi.io/gpt-image-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-6-prompts)** · **[Use GPT Image 2.6 API](https://beatapi.io/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-6-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-6-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-6-prompts)** · [简体中文](./README.zh-CN.md) · [Contribute](./CONTRIBUTING.md)
+**[Live Prompt Gallery](https://beatapi.io/gpt-image-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-6-prompts)** · **[Use GPT Image 2.6 API](https://beatapi.io/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-6-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-6-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-6-prompts)** · [简体中文](./README.zh-CN.md) · [Contribute](./CONTRIBUTING.md) · [RapidAPI](https://rapidapi.com/kh844257437/api/gpt-image-2-6-api-ai-image-typography-generator-4k)
 
 **Browse by category:** [Latest examples (2)](#latest-examples) · [Official examples (3)](#official-examples) · [Stickers & reactions (33)](#stickers-and-reactions) · [Flash cuts & branding (23)](#flash-cuts-and-branding) · [Ambient loops (30)](#ambient-loops) · [Pixel art & UI motion (27)](#pixel-art-and-ui-motion)
 
@@ -839,6 +839,12 @@ Source-attributed GPT Image 2.6 images, looping GIFs, and prompts curated by [Be
 </td>
 </tr>
 </table>
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/gpt-image-2-6-api-ai-image-typography-generator-4k)
+
+- **RapidAPI Hub:** [GPT Image 2.6 API on RapidAPI](https://rapidapi.com/kh844257437/api/gpt-image-2-6-api-ai-image-typography-generator-4k) — official BeatAPI access channel on RapidAPI Hub
 
 ## Scope and attribution
 
