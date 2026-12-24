@@ -63,7 +63,7 @@ function buildEn() {
   const galleryUrl = `https://beatapi.io/gpt-image-2-6-prompts?${UTM_README}`;
   const apiUrl = `https://beatapi.io/gpt-image-2-6-api?${UTM_README}`;
   const pricingUrl = `https://beatapi.io/pricing?${UTM_README}`;
-  const docsUrl = `https://docs.beatapi.io/quick-guide?${UTM_README}`;
+  const docsUrl = `https://beatapi.io/docs/quick-guide?${UTM_README}`;
 
   const promptCount = cases.filter((c) => c.hasPrompt).length;
   const showcaseCount = cases.length - promptCount;
@@ -127,7 +127,7 @@ function buildZh() {
   const galleryUrl = `https://beatapi.io/zh/gpt-image-2-6-prompts?${UTM_README}`;
   const apiUrl = `https://beatapi.io/zh/gpt-image-2-6-api?${UTM_README}`;
   const pricingUrl = `https://beatapi.io/zh/pricing?${UTM_README}`;
-  const docsUrl = `https://docs.beatapi.io/quick-guide?${UTM_README}`;
+  const docsUrl = `https://beatapi.io/docs/quick-guide?${UTM_README}`;
 
   const promptCount = cases.filter((c) => c.hasPrompt).length;
   const showcaseCount = cases.length - promptCount;
